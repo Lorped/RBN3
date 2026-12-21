@@ -17,7 +17,7 @@
     "@angular/compiler": "^20.3.28",
     "@angular/core": "^20.3.28",
     "@angular/forms": "^17.2.0",
-    "@angular/material": "^17.1.2",
+    "@angular/material": "^22.3.4",
     "@angular/platform-browser": "^17.2.0",
     "@angular/platform-browser-dynamic": "^17.2.0",
     "@angular/router": "^17.2.0",
